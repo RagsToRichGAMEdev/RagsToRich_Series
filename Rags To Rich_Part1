@@ -1,0 +1,94 @@
+import java.util.*;
+
+class RagsToRich {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        
+        // --- PAGE 1: AGE CHECK ---
+        System.out.println("Welcome to 'Rags to Rich'. (A story-driven RPG by Jigar)");
+        System.out.println("Before starting, you must be 13+. Are you? (true/false)");
+        
+        // Handling potential input errors
+        boolean ageVerification = sc.nextBoolean();
+        
+        if (!ageVerification) {
+            System.out.println("Access Denied. Try again when you are 13. Goodbye.");
+        } else {
+            // --- PAGE 1: THE KIDNAPPING ---
+            System.out.println("\n[ STATUS ] Location: City Streets | Health: 100% | Money: $0");
+            System.out.println("----------------------------------------------------------");
+            System.out.println("Suddenly, someone lifts you up and covers your head with a black baggy mask.");
+            System.out.println("You feel yourself being pushed into a car; the seat is vibrating. You're moving...");
+            System.out.println("You are made to walk inside a building. Suddenly, the mask is ripped off.");
+            System.out.println("Your eyelids snap shut against the blinding light. Slowly, your eyes adjust...");
+            
+            // --- PAGE 2: THE MAFIA BOSS ---
+            System.out.println("\n[ BOSS ]: 'Hey there. You look new in town—poor and jobless.'");
+            System.out.println("[ BOSS ]: 'I think you'd make a great right-hand man, but you need to pass a test first.'");
+            System.out.println("[ BOSS ]: 'There's an ATM nearby. My men will drop you 100m away. Loot it before the cops arrive.'");
+            System.out.print("Are you ready for the heat? (true/false): ");
+            boolean lootStart = sc.nextBoolean();
+            
+            if (!lootStart) {
+                System.out.println("\n[ BOSS ]: 'No room for cowards in my city.'");
+                System.out.println("*BANG!* A bullet goes straight through your head. [ WASTED ]");
+            } else {
+                // --- PAGE 2: THE ATM APPROACH ---
+                System.out.println("\nThree armed men drop you off 100m from the target. The lanes are dark and empty.");
+                System.out.println("You look around. This is your chance. You could hit the ATM or just bolt into the shadows.");
+                System.out.print("Do you proceed with the loot? (true/false): ");
+                boolean lootATM = sc.nextBoolean();
+                
+                if (!lootATM) {
+                    // --- PAGE 2 & 3: THE POLICE OPTION ---
+                    System.out.println("\nYou sprint through the dark lanes and eventually find a building: 'POLICE STATION'.");
+                    System.out.print("Do you go inside and seek protection? (true/false): ");
+                    boolean police = sc.nextBoolean();
+                    
+                    if (!police) {
+                        System.out.println("\nThe Mafia men let you run just far enough to give you hope... then they open fire.");
+                        System.out.println("You collapse in the alley. [ WASTED ]");
+                    } else {
+                        // --- PAGE 3: THE SPY ENDING ---
+                        System.out.println("\nThe Police Commissioner looks impressed. He offers you a deal: Become an undercover spy.");
+                        System.out.println("You agree. You don't want to die hungry and broke.");
+                        System.out.println("Now you have $110,000. To the law, you're a hero. To the streets, you're a ghost.");
+                        System.out.println("Together, you dismantle gangs while building your own secret empire. Money flows in.");
+                        System.out.println("You have become the very threat the Mafia feared. Part 1 Ends.");
+                    }
+                } else {
+                    // --- PAGE 3: THE HEIST ---
+                    System.out.println("\nYou're handed a heavy hammer and a pistol. You smash the ATM—cash flies everywhere!");
+                    System.out.println("Sirens wail in the distance. People are screaming. Your getaway car is waiting.");
+                    System.out.print("Do you try to run alone with all the cash? (true/false): ");
+                    boolean runAlone = sc.nextBoolean();
+                    
+                    if (runAlone) {
+                        // --- PAGE 3 & 4: THE BRIBE ---
+                        System.out.println("\nYou try to vanish, but the perimeter is sealed. You are caught red-handed.");
+                        System.out.println("You have $110,000 in the bag. You can try to bribe the officers or fight your way out.");
+                        System.out.print("Do you offer a bribe? (true/false): ");
+                        boolean bribe = sc.nextBoolean();
+                        
+                        if (bribe) {
+                            System.out.println("\nMoney talks. The officers look away as you slip into the night with your freedom.");
+                            System.out.println("You're broke again, but you're alive. For now. Part 1 Ends.");
+                        } else {
+                            System.out.println("\nYou try to resist, but more backup arrives. You are overpowered and thrown into a cell.");
+                            System.out.println("The cell door slams shut. [ WASTED ]");
+                        }
+                    } else {
+                        // --- PAGE 4: THE MAFIA ENDING ---
+                        System.out.println("\nYou dive into the getaway car just as the red and blue lights appear. You vanish like smoke.");
+                        System.out.println("The Boss is thrilled. He throws a massive party and hands you $200,000.");
+                        System.out.println("[ BOSS ]: 'Welcome to the family, Right-Hand. This city is ours.'");
+                        System.out.println("\nNote: The game gets harder from here. Choose your adventures wisely. Part 1 Ends.");
+                    }
+                }
+            }
+        }
+        System.out.println("\n----------------------------------------------------------");
+        System.out.println("Did you enjoy the ride? Part 2 drops next Sunday!");
+        System.out.println("Stay tuned for the 'Underworld Rise'...");
+    }
+}
