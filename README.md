@@ -12,4 +12,4 @@ About Me: Student & Java Developer
 ​Systematic Planning: I don’t just start coding; I plan my game’s "flow" first. I’ve even designed my current project to have weekly updates every Sunday, which requires disciplined coding and debugging.
 ​My Goal:
 ​I want to master Object-Oriented Programming (OOPs) and build even more complex systems. For me, coding is like solving a puzzle—once the logic is right, everything falls into place.
-​Bhai, ab ye ekdum 9th class ke student ka "Professional Tech Bio" lag raha hai. Isme teri Java ki mehnat aur BlueJ wala talent saaf dikh raha hai.
+​
