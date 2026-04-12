@@ -1,0 +1,83 @@
+import java.util.*;
+
+class RTR_2 {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.println("Hey there, it is RTR 2 (Second part of my game).");
+        System.out.println("If you have not tried the first part, please give it a push. Promise, it won't be boring.");
+        System.out.println("Pls tell in which role did you finish the game: 'right-hand', 'independent mafia', or 'police spy'?");
+        
+        String role = sc.nextLine();
+        
+        if (role.equalsIgnoreCase("independent mafia")) {
+            System.out.println("\nSince that day, you and your recruited goons have committed countless crimes—murders, heists, and massive scandals.");
+            System.out.println("Today, you own a mansion and trillions in cash. You are sitting by your private pool, sipping on chilled 'Malai Lassi'.");
+            System.out.println("Suddenly, your guard hands you a letter. It is signed by someone named 'Underworld Rise'.");
+            System.out.println("\n[The Letter]: 'Meet me at the City Casino tonight at 8 PM. Come alone. No bodyguards.'");
+            System.out.println("But wait... you already had a romantic dinner date planned with your girlfriend at the same time.");
+            
+            System.out.println("\nWhat will you choose?");
+            System.out.println("1. Go to the Casino meeting (Alone).");
+            System.out.println("2. Go on the date with your girlfriend.");
+            System.out.print("Enter choice (1 or 2): ");
+            int choice = sc.nextInt();
+            
+            if (choice == 1) {
+                System.out.println("\nYou decide to prioritize business. You leave your mansion without any guards.");
+                System.out.println("You reach the City Casino. As soon as you step through the entrance gate...");
+                System.out.println("\n*** YOU STAND SHOCKED! ***");
+            } else {
+                System.out.println("\nYou choose love. You reach the restaurant and call your girlfriend to come inside.");
+                System.out.println("Girlfriend (on phone): 'Hey baby, I'm so sorry! I'm actually at a friend's party right now. I can't make it tonight.'");
+                System.out.println("\nYou are frustrated. Your date is cancelled and you have nothing to do.");
+                System.out.println("You think, 'Since I'm already out, let's check out that Casino meeting anyway.'");
+                System.out.println("\nYou arrive at the City Casino gate. The air feels cold.");
+                System.out.println("As you step inside, your eyes widen. You are frozen in shock at what you see!");
+                System.out.println("\n*** SHOCKED! TO BE CONTINUED... ***");
+            }
+        } 
+        else if (role.equalsIgnoreCase("right-hand")) {
+            System.out.println("\nAs a mafia man, you are introduced to the underworld of drug dealing, smuggling, and high-stakes assassinations.");
+            System.out.println("Mission: Kill the Mayor. You are the leader of a 4-man squad.");
+            System.out.println("The police are patrolling! You see the Mayor's bulletproof car approaching.");
+            System.out.println("You assure your team: 'No need to be afraid. We call the helicopter and escape. Simple.'");
+            
+            System.out.print("\nBlast the whole thing with a bazooka? (true/false): ");
+            boolean bazooka = sc.nextBoolean();
+            
+            if (bazooka) {
+                System.out.println("\nKABOOM! The car blasts off. You escape in the chopper and destroy the police chopper too.");
+                System.out.println("MISSION COMPLETED.");
+            } else {
+                System.out.println("\nYou reach for the sniper, but someone shoots your hand. The officers are here!");
+                System.out.println("Would you choose to continue the struggle and call for the chopper? (true/false)");
+                boolean struggle = sc.nextBoolean();
+                if (struggle) {
+                    System.out.println("\nA police chopper arrives... KABOOM! You die as a martyr.");
+                } else {
+                    System.out.println("\nYou lift the big boy. Aim it and... fire!");
+                }
+            }
+        } 
+        else if (role.equalsIgnoreCase("police spy")) {
+            System.out.println("\nCommissioner: 'Report to station tonight, it's urgent!'");
+            System.out.print("Report? (true/false): ");
+            boolean report = sc.nextBoolean();
+            sc.nextLine(); 
+
+            if (!report) {
+                System.out.println("\nAt the restaurant, you spot the ATM robbery car! Squad busted.");
+                System.out.println("Commissioner: 'Beta, hospital toh nahi lag raha... Butter Chicken?'");
+            } else {
+                System.out.println("\n[Casino Mission: The Decoy Logic]");
+                System.out.println("The sedan at the Casino was EMPTY! Your wife calls from Royal Plaza.");
+                System.out.println("You: 'Sir, they tricked us! To the restaurant now!'");
+                System.out.println("The past caught up to him. MISSION ACCOMPLISHED!");
+            }
+        } 
+        else {
+            System.out.println("\nInvalid role! Please retry.");
+        }
+    }
+}
